@@ -20,7 +20,7 @@ This repo is a sort of "cheat sheet" written as I figured out ways of making the
 
 - Using Quarto to produce accessible HTML files from Jupyter Notebook / Google Colab (.ipynb) files.
 
-- Using  Powerpoint (.pptx) or Libreoffice Impress (.odp) slide presentation file (which is typically quite inaccessible) to create a Quarto Markdown (.qmd) file
+- 
 
 - Using Quarto to create a quarto markdown (.qmd) from a Powerpoint (.pptx) or Libreoffice Impress (.odp) slide presentation file (typically quite inaccessible). The .qmd file can be edited for accessibility and then used for future edits of the presentation, and used to output HTML files for giving the presentation and for accessibly posting.
 
